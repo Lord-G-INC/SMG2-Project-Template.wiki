@@ -33,7 +33,8 @@ The Blue Coin counter on the top of the Pause Menu screen displays the number of
 For example, the `RedBlueExGalaxy` entry is set to ID #30 through ID #59 (or 30 Blue Coin IDs). This means that the Pause Menu counter will only count up for Blue Coins collected in that ID range.<br/>
 ![bluecoincounterpausemenu](https://github.com/Lord-G-INC/SMG2-Project-Template/assets/74565954/d59bb0c8-c15c-42c2-ad4d-8ffbb18a6993)<br/>
 In this example, 4 of the 30 Blue Coins in the 30-59 range are collected.<br/>
-This also defines the `/XX` texture to the right of the counter.
+This also defines the `/XX` texture to the right of the counter.<br/>
+The other three counters display the total number of collected Blue Coins in the entire game.
 
 # Purpose
 Blue Coins do not yet have a programmed purpose. They can not be spent.
