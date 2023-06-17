@@ -1,4 +1,4 @@
-# Super Mario Sunshine Styled Blue Coins
+# Super Mario Sunshine Blue Coins
 This feature of PTD is currently exclusive under the `-smss` compiler flag.
 This is a port of Super Mario Sunshine's Blue Coin system in SMG2.<br/>
 
