@@ -18,6 +18,7 @@ Red Coins must be linked to a Red Coin Controller through Group ID. Once all the
 * `Obj_arg2` bool, Use Air Bubble, Default: false
 * `Obj_arg3` bool, Invalidate Shadows, Default: false
 * `Obj_arg4` long, `SW_B` activation appear delay, Default: 0<br/>
+* `Obj_arg5` bool, Red Coin Counter Number Position, Default: false (Red Coin position), Enabled: Mario's position<br/>
 
 ![redcoinappear](https://github.com/Lord-G-INC/SMG2-Project-Template/assets/74565954/43971d61-145c-4d2a-adfd-08b05aecd0d3)<br/>
 This Red Coin is spawned using `SW_B` and is using the default `Obj_arg0` launch velocity value of 250.<br/>
@@ -31,7 +32,6 @@ This Red Coin is spawned using `SW_B` and is using the default `Obj_arg0` launch
 * `Obj_arg0` bool, Reward Coins, Default: true
 * `Obj_arg1` long, Power Star Check, Default: 0
 * `Obj_arg2` long, Picture Font Icon ID, Default: Power Star (55)
-* `Obj_arg3` bool, Red Coin Counter Number Position, Default: false (Red Coin position), Enabled: Mario's position<br/>
 
 `Obj_arg0` determines if 2 coins should be rewarded when a Red Coin is collected. This is true by default.<br/>
 <br/>
