@@ -1,0 +1,35 @@
+# Red Coins in SMG2
+
+# Required Files
+* /LayoutData/RedCoinCounter.arc (Custom)
+* /LayoutData/RedCoinCounterPlayer.arc (Custom)
+* /ObjectData/RedCoin.arc (Custom)
+* /ObjectData/RedCoinSwitch.arc (Custom and Optional)
+
+# Behavior
+WIP
+
+# Setup and Usage
+Red Coins must be linked to a Red Coin Controller through Group ID. Once all the linked Red Coins are collected, the `SW_A` event linked to the Red Coin Controller is activated. 
+
+# Object Arguments (Red Coin)
+* `Obj_arg0` float, `SW_B` activation launch velocity, Default: 250
+* `Obj_arg1` bool, Use MapObjConnector, Default: false
+* `Obj_arg2` bool, Use Air Bubble, Default: false
+* `Obj_arg3` bool, Invalidate Shadows, Default: false
+* `Obj_arg4` long, `SW_B` activation appear delay, Default: 0
+
+# Object Arguments (Red Coin Controller)
+* `Obj_arg0` bool, Reward Coins, Default: true
+* `Obj_arg1` long, Power Star Check, Default: 0
+* `Obj_arg2` long, Picture Font Icon ID, Default: Power Star (55)
+* `Obj_arg3` bool, Red Coin Counter Number Position, Default: false (Red Coin position), Enabled: Mario's position<br/>
+
+`Obj_arg0` determines if 2 coins should be rewarded when a Red Coin is collected. This is true by default.<br/>
+<br/>
+![redcoincounterstarindicator](https://github.com/Lord-G-INC/SMG2-Project-Template/assets/74565954/1b18be4f-dba2-4e03-bd38-4c31ea0f04f0)<br/>
+Object arguments 1 and 2 determine the small star icon. This icon only appears when the Star ID defined in `Obj_arg1` is collected. `Obj_arg2` determines the Picture Font Icon ID to display. The number must not be in hex.<br/>
+If Icon 0x72 (Bronze Power Star) is desired, then 114 would be set in the `Obj_arg1` field.<br/>
+This feature is entirely optional.
+
+# Red Coin Switch
