@@ -19,13 +19,19 @@ Red Coins must be linked to a Red Coin Controller through Group ID. Once all the
 * `Obj_arg3` bool, Invalidate Shadows, Default: false
 * `Obj_arg4` long, `SW_B` activation appear delay, Default: 0<br/>
 * `Obj_arg5` bool, Red Coin Counter Number Position, Default: false (Red Coin position), Enabled: Mario's position<br/>
+<br/>
 
 ![redcoinappear](https://github.com/Lord-G-INC/SMG2-Project-Template/assets/74565954/43971d61-145c-4d2a-adfd-08b05aecd0d3)<br/>
 This Red Coin is spawned using `SW_B` and is using the default `Obj_arg0` launch velocity value of 250.<br/>
+Red Coins will never time out.<br/>
+<br/>
+
+![redcoinairbubble](https://github.com/Lord-G-INC/SMG2-Project-Template/assets/74565954/2f3741f6-d0a3-45ff-838d-58c6055e3882)<br/>
+This Red Coin is in an Air Bubble as `Obj_arg2` is set to true.<br/>
 <br/>
 
 ![redcoinlayoutpos](https://github.com/Lord-G-INC/SMG2-Project-Template/assets/74565954/d3848851-1077-4c5c-a077-e4e2465126ca)<br/>
-`Obj_arg5` determines the number layout behavior. The left Red Coin uses the default option (0), which means the number will appear and follow the Red Coin's position. The second Red Coin has `Obj_arg5` set to 0, which causes the number to follow the player instead.
+`Obj_arg5` determines the number layout behavior. The left Red Coin uses the default option (-1), which means the number will appear and follow the Red Coin's position. The second Red Coin has `Obj_arg5` set to 0, which causes the number to follow the player instead.
 
 
 # Object Arguments (Red Coin Controller)
