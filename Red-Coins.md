@@ -7,7 +7,7 @@
 * /ObjectData/RedCoinSwitch.arc (Custom and Optional)
 
 # Behavior
-WIP
+Red Coins activate an event when all of them are collected, typically 8.
 
 # Setup and Usage
 Red Coins must be linked to a Red Coin Controller through Group ID. Once all the linked Red Coins are collected, the `SW_A` event linked to the Red Coin Controller is activated. 
@@ -20,9 +20,11 @@ Red Coins must be linked to a Red Coin Controller through Group ID. Once all the
 * `Obj_arg4` long, `SW_B` activation appear delay, Default: 0<br/>
 
 ![redcoinappear](https://github.com/Lord-G-INC/SMG2-Project-Template/assets/74565954/43971d61-145c-4d2a-adfd-08b05aecd0d3)<br/>
-This Red Coin is spawned using `SW_B` and is using the default `Obj_arg0` launch velocity value of 250.
+This Red Coin is spawned using `SW_B` and is using the default `Obj_arg0` launch velocity value of 250.<br/>
+<br/>
 
-
+![redcoinlayoutpos](https://github.com/Lord-G-INC/SMG2-Project-Template/assets/74565954/d3848851-1077-4c5c-a077-e4e2465126ca)<br/>
+`Obj_arg5` determines the number layout behavior. The left Red Coin uses the default option (0), which means the number will appear and follow the Red Coin's position. The second Red Coin has `Obj_arg5` set to 0, which causes the number to follow the player instead.
 
 
 # Object Arguments (Red Coin Controller)
@@ -37,5 +39,3 @@ This Red Coin is spawned using `SW_B` and is using the default `Obj_arg0` launch
 Object arguments 1 and 2 determine the small star icon. This icon only appears when the Star ID defined in `Obj_arg1` is collected. `Obj_arg2` determines the Picture Font Icon ID to display. The number must not be in hex.<br/>
 If Icon 0x72 (Bronze Power Star) is desired, then 114 would be set in the `Obj_arg1` field.<br/>
 This feature is entirely optional.
-
-# Red Coin Switch
