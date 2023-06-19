@@ -32,7 +32,7 @@ This Red Coin is in an Air Bubble as `Obj_arg2` is set to true.<br/><br/>
 `Obj_arg3` disables the creation of a shadow<br/><br/>
 
 ![redcoinlayoutpos](https://github.com/Lord-G-INC/SMG2-Project-Template/assets/74565954/d3848851-1077-4c5c-a077-e4e2465126ca)<br/>
-`Obj_arg5` determines the number layout behavior. The left Red Coin uses the default option (-1), which means the number will appear and follow the Red Coin's position. The second Red Coin has `Obj_arg5` set to 0, which causes the number to follow the player instead.
+`Obj_arg5` determines the number layout behavior. The left Red Coin uses the default option (-1), which means the number will appear and follow the Red Coin's position. The right Red Coin has `Obj_arg5` set to 0, which causes the number to follow the player instead.
 
 # Object Arguments (Red Coin Controller)
 * `Obj_arg0` bool, Reward Coins, Default: true
@@ -43,5 +43,5 @@ This Red Coin is in an Air Bubble as `Obj_arg2` is set to true.<br/><br/>
 
 ![redcoincounterstarindicator](https://github.com/Lord-G-INC/SMG2-Project-Template/assets/74565954/1b18be4f-dba2-4e03-bd38-4c31ea0f04f0)<br/>
 Object arguments 1 and 2 determine the small star icon. This icon only appears when the Star ID defined in `Obj_arg1` is collected. `Obj_arg2` determines the Picture Font Icon ID to display. The number must not be in hex.<br/>
-If Icon 0x72 (Bronze Power Star) is desired, then 114 would be set in the `Obj_arg1` field.<br/>
+If Icon 0x72 (Bronze Power Star) is desired, then 114 would be set in the `Obj_arg2` field.<br/>
 This feature is entirely optional.
