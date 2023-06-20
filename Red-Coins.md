@@ -1,8 +1,10 @@
 # Required Files
-* /LayoutData/RedCoinCounter.arc (Custom)
-* /LayoutData/RedCoinCounterPlayer.arc (Custom)
-* /ObjectData/RedCoin.arc (Custom)
-* /ObjectData/RedCoinSwitch.arc (Custom and Optional)
+|File Path and Name|Type|
+|-|-|
+|/LayoutData/RedCoinCounter.arc|Custom|
+|/LayoutData/RedCoinCounterPlayer.arc|Custom|
+|/ObjectData/RedCoin.arc|Custom|
+|/ObjectData/RedCoinSwitch.arc|Custom|
 
 # Behavior
 Red Coins activate an event when all of them are collected, typically 8.
