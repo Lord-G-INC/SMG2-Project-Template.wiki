@@ -13,7 +13,7 @@ Red Coins activate an event when all of them are collected, typically 8.
 Red Coins must be linked to a Red Coin Controller through Group ID. Once all the linked Red Coins are collected, the `SW_A` event linked to the Red Coin Controller is activated.<br/>
 
 ![redcoinall](https://github.com/Lord-G-INC/SMG2-Project-Template/assets/74565954/6b8d00f7-fbaf-4400-b2b3-e5e721e83c5b)<br/>
-Here, a [Power Star Spawner](https://github.com/Lord-G-INC/SMG2-Project-Template/wiki/) is linked to the Red Coin Controller.
+Here, a [Power Star Spawner](https://github.com/Lord-G-INC/SMG2-Project-Template/wiki/Power-Star-Spawner) is linked to the Red Coin Controller.
 
 
 # Parameters (Red Coin)
