@@ -28,7 +28,7 @@ Each button can have its own price. Here, they are all set to 30.
 Example of custom pricing.
 
 ![bluecoinboarddatatable2](https://github.com/Lord-G-INC/SMG2-Project-Template/assets/74565954/3c553a3b-3068-4803-930a-a87672457ad1)<br/>
-The BCSV table looks like this. However, the amount of Blue Coins to unlock all 8 levels would be 278, a value that is not achievable with the Blue Coin System, as the maximum Blue Coins per save file is 255.
+The BCSV table looks like this. However, the amount of Blue Coins to unlock all 8 levels in this example would be 278, a value that is not achievable with the Blue Coin System, as the maximum Blue Coins per save file is 255.
 
 # Technical Details
 The Blue Coin Board saves to the first 8 of the 32 existing Blue Coin Flags.
