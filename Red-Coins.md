@@ -53,6 +53,7 @@ This Red Coin is in an Air Bubble as `Obj_arg2` is set to true.<br/><br/>
 |`Obj_arg0`|bool|Reward Coins|true|Defined below|
 |`Obj_arg1`|long|Power Star Check|0 (Disabled)|Defined below|
 |`Obj_arg2`|long|Picture Font Icon ID|55 (Power Star)|Defined below|
+|`Obj_arg3`|long|Layout Visibility Behavior|-1|Defined below|
 |`SW_A`|Switch (Write)|NA|NA|Activates when all linked Red Coins are collected|
 |`GroupId`|long|Red Coin Group|NA|Links Red Coins to the Red Coin Controller|
 
@@ -62,3 +63,6 @@ This Red Coin is in an Air Bubble as `Obj_arg2` is set to true.<br/><br/>
 Object arguments 1 and 2 determine the small star icon. This icon only appears when the Star ID defined in `Obj_arg1` is collected. `Obj_arg2` determines the Picture Font Icon ID to display. The number must not be in hex.<br/>
 If Icon 0x72 (Bronze Power Star) is desired, then 114 would be set in the `Obj_arg2` field.<br/>
 This feature is entirely optional.
+
+`Obj_arg3` determines the RedCoinCounter's visibility behavior. Default (-1) sets the layout to appear on collection of the first coin.<br/>
+Setting it to 0 will cause the layout to be constantly visible, until all linked Red Coins are collected.
