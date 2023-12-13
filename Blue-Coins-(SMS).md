@@ -1,14 +1,17 @@
 # Super Mario Sunshine Blue Coins
 This feature of PTD is currently exclusive under the `-smss` compiler flag.
-This is a port of Super Mario Sunshine's Blue Coin system in SMG2.<br/>
+This is a recreation of Super Mario Sunshine's Blue Coin system in SMG2.<br/>
 
-# Required Files
-* /LayoutData/BlueCoinCounterInStage.arc (Custom)
-* /LayoutData/FileInfo.arc (Modified)
-* /LayoutData/PauseMenu.arc (Modified)
-* /ObjectData/BlueCoin.arc (Custom)
-* /ObjectData/BlueCoinClear.arc (Custom)
-* /SystemData/BlueCoinIDRangeTable.arc (Custom)
+#  Edited files
+|File Path|Modification Type|Target Project|
+|-|-|-|
+|/LayoutData/BlueCoinBoard.arc|Custom|SMSS|
+|/LayoutData/BlueCoinCounterInStage.arc|Custom|NA|
+|/LayoutData/FileInfo.arc|Modified|NA|
+|/LayoutData/PauseMenu.arc|Modified|NA|
+|/ObjectData/BlueCoin.arc|Custom|NA|
+|/ObjectData/BlueCoinClear.arc|Custom|NA|
+|/SystemData/BlueCoinIDRangeTable.arc|Custom|NA|
 
 # Saving
 Blue Coin collection data saves to a file named `BlueCoinData.bin` in the game's save data.<br/>
@@ -18,6 +21,8 @@ There can be *no more* than 255 Blue Coins.
 Blue Coins are tracked using an ID based system. This ID is defined by the Blue Coin's `Obj_arg0`.<br/>
 Once a Blue Coin is collected, that ID is marked as collected. All Blue Coins with that ID will use a clear model instead of the standard Blue Coin model.
 
+# Purpose
+The purpose of Blue Coins in the Super Mario Starshine project is that they unlock extra levels. This is handled by the Blue Coin Board, a custom layout that is made for spending Blue Coins.
 
 # Counters and the ID Range Table
 The Blue Coin system adds four unique Blue Coin counters to the game's menus and HUD.<br/>
