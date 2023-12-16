@@ -30,5 +30,32 @@ Example of custom pricing.
 ![bluecoinboarddatatable2](https://github.com/Lord-G-INC/SMG2-Project-Template/assets/74565954/3c553a3b-3068-4803-930a-a87672457ad1)<br/>
 The BCSV table looks like this. However, the amount of Blue Coins to unlock all 8 levels in this example would be 278, a value that is not achievable with the Blue Coin System, as the maximum Blue Coins per save file is 255.
 
+# MSBT Text Information
+The Blue Coin Board's text data is stored in this location:<br/>
+    Archive: /LocalizeData/Language/MessageData/LayoutMessage.arc<br/>
+    File: /LayoutMessage.arc/Layout_BlueCoinBoard.msbt
+
+Note: [galaxymsbt](https://github.com/SunakazeKun/galaxymsbt) might throw an error when opening this file due to the usage of additional text icons.
+
+|Text Name|Number Arg Indices|String Arg Indices|Usage Description|
+|-|-|-|-|
+|BoardButton_Locked|0|1|Used by locked buttons|
+|BoardButton_UnlockedCleared|NA|0|Used by unlocked, but uncleared buttons|
+|BoardButton_UnlockedUncleared|NA|0|Used by unlocked and cleared buttons|
+|BoardInfoWindow_ConfirmPlayStage|NA|0|Confirmation window to play selected stage|
+|BoardInfoWindow_ConfirmPlayStageNo|NA|NA|Play confirmation window "No" option|
+|BoardInfoWindow_ConfirmPlayStageYes|NA|NA|Play confirmation window "Yes" option|
+|BoardInfoWindow_ConfirmUnlockStage|0, 1|NA|Confirmation window to unlock selected stage|
+|BoardInfoWindow_ConfirmUnlockStageNo|NA|NA|Unlock confirmation window "No" option|
+|BoardInfoWindow_ConfirmUnlockStageYes|NA|NA|Unlock confirmation window "Yes" option|
+|BoardInfoWindow_NotEnoughBlueCoins|NA|NA|Warning message for not having enough Blue Coins|
+|BoardTitle|NA|NA|Title text, placed on the upper portion of the screen|
+|WinBase_AllSpent|NA|NA|Used by the side window, replaces the Blue Coin Counter when all 8 buttons are unlocked|
+|WinBase_Complete|NA|NA|Used by the side window, replaces the Blue Coin Counter when all 8 buttons are unlocked and cleared|
+|WinBase_Locked|0|1|Used by the side window, appears when pointing over a locked button|
+|WinBase_NoSelection|NA|NA|Used by the side window, appears when not pointing at a button|
+|WinBase_Unlocked|NA|0|Used by the side window, appears when pointing at an unlocked, but not cleared button|
+|WinBase_Unlocked|NA|0|Used by the side window, appears when pointing at an unlocked and cleared button|
+
 # Technical Details
 The Blue Coin Board saves to the first 8 of the 32 existing Blue Coin Flags.
