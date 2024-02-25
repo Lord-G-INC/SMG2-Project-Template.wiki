@@ -54,6 +54,9 @@ This Red Coin is in an Air Bubble as `Obj_arg2` is set to true.<br/><br/>
 |`Obj_arg1`|long|Power Star Check|0 (Disabled)|Defined below|
 |`Obj_arg2`|long|Picture Font Icon ID|55 (Power Star)|Defined below|
 |`Obj_arg3`|long|Layout Visibility Behavior|-1|Defined below|
+|`Obj_arg3`|long|Layout Visibility Behavior|-1|Defined below|
+|`Obj_arg3`|long|Layout Visibility Behavior|-1|Defined below|
+|`Obj_arg7`|long|Layout Visibility Behavior|-1|Defined below|
 |`SW_A`|Switch (Write)|NA|NA|Activates when all linked Red Coins are collected|
 |`GroupId`|long|Red Coin Group|NA|Links Red Coins to the Red Coin Controller|
 
