@@ -16,7 +16,7 @@ Red Coins must be linked to a Red Coin Controller through Group ID. Once all the
 Here, a [Power Star Spawner](https://github.com/Lord-G-INC/SMG2-Project-Template/wiki/Power-Star-Spawner) is linked to the Red Coin Controller.
 
 
-# Parameters (Red Coin) (These parameters are new, not yet committed!)
+# Parameters (Red Coin)
 |Parameter Name|Type|Name|Default Value|Purpose|
 |-|-|-|-|-|
 |`Obj_arg0`|float|`SW_B` activation launch velocity|250|Defined below|
