@@ -20,13 +20,13 @@ Here, a [Power Star Spawner](https://github.com/Lord-G-INC/SMG2-Project-Template
 |Parameter Name|Type|Name|Default Value|Purpose|
 |-|-|-|-|-|
 |`Obj_arg0`|float|`SW_B` activation launch velocity|250|Defined below|
-|`Obj_arg1`|bool|Use Air Bubble|false|Defined below|
+|`Obj_arg1`|bool|Red Coin Counter Number Position|false|Defined below|
 |`Obj_arg2`|long|`SW_B` activation appear delay|0|Defined below|
 |`Obj_arg3`|bool|Shadow Calculation|Identical to [Coin](<https://sunakazekun.github.io/galaxydatabase/config_Coin.html>)|NA|
 |`Obj_arg4`|int|Pose Type|Identical to [Coin](<https://sunakazekun.github.io/galaxydatabase/config_Coin.html>)|NA|
 |`Obj_arg5`|float|Shadow Drop Distance|Identical to [Coin](<https://sunakazekun.github.io/galaxydatabase/config_Coin.html>)|NA|
 |`Obj_arg6`|int|Shadow Type|Identical to [Coin](<https://sunakazekun.github.io/galaxydatabase/config_Coin.html>)|NA|
-|`Obj_arg7`|bool|Red Coin Counter Number Position|false|Defined below|
+|`Obj_arg7`|bool|Inside Bubble?|Identical to [Coin](<https://sunakazekun.github.io/galaxydatabase/config_Coin.html>)|NA|
 |`SW_APPEAR`|Switch (Read)|NA|NA|Appear|
 |`SW_A`|Switch (Write)|NA|NA|Activates on coin collection|
 |`SW_B`|Switch (Read)|NA|NA|Appear Pop|
