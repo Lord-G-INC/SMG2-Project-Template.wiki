@@ -1,5 +1,5 @@
 The Blue Coin Board is a custom layout with the purpose of trading Blue Coins for bonus stages.<br/>
-This project was made by me for SPG64's project Super Mario Starshine.
+This project was made by Evanbowl for SPG64's project Super Mario Starshine.
 
 # Files
 |File Path|Modification Type|Target Project|
@@ -21,7 +21,7 @@ The stage's name is not revealed to the player until that stage's button is unlo
 This BCSV table determines the destination stage and scenario for each buttons, as well as the price for each button.<br/>
 
 ![bluecoinboarddatatable](https://github.com/Lord-G-INC/SMG2-Project-Template/assets/74565954/448783fa-ba25-44e6-8608-c7983e28f99d)<br/>
-Each button can have its own price. Here, they are all set to 30.
+Each button can have its own price. Here, they are all set to 30, as used in Super Mario Starshine.
 
 # Blue Coin Board Data Table Customization Example
 ![BlueCoinBoardCustomPrices](https://github.com/Lord-G-INC/SMG2-Project-Template/assets/74565954/d8ac6c34-2837-4a5c-8804-bb8ac50eda9d)<br/>
@@ -35,13 +35,13 @@ The Blue Coin Board's text data is stored in this location:<br/>
     Archive: /LocalizeData/Language/MessageData/LayoutMessage.arc<br/>
     File: /LayoutMessage.arc/Layout_BlueCoinBoard.msbt
 
-Note: [galaxymsbt](https://github.com/SunakazeKun/galaxymsbt) might throw an error when opening this file due to the usage of additional text icons.
+Note: [galaxymsbt](https://github.com/SunakazeKun/galaxymsbt) might throw an error when opening this file due to the usage of additional text icons. If so, additional icon entries will need to be added in the configurations.
 
 |Text Name|Number Arg Indices|String Arg Indices|Usage Description|
 |-|-|-|-|
 |BoardButton_Locked|0|1|Used by locked buttons|
-|BoardButton_UnlockedCleared|NA|0|Used by unlocked, but cleared buttons|
-|BoardButton_UnlockedUncleared|NA|0|Used by unlocked and uncleared buttons|
+|BoardButton_UnlockedCleared|NA|0|Used by unlocked, and cleared buttons|
+|BoardButton_UnlockedUncleared|NA|0|Used by unlocked, and uncleared buttons|
 |BoardInfoWindow_ConfirmPlayStage|NA|0|Confirmation window to play selected stage|
 |BoardInfoWindow_ConfirmPlayStageNo|NA|NA|Play confirmation window "No" option|
 |BoardInfoWindow_ConfirmPlayStageYes|NA|NA|Play confirmation window "Yes" option|
