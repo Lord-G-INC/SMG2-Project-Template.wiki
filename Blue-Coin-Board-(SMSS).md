@@ -40,8 +40,8 @@ Note: [galaxymsbt](https://github.com/SunakazeKun/galaxymsbt) might throw an err
 |Text Name|Number Arg Indices|String Arg Indices|Usage Description|
 |-|-|-|-|
 |BoardButton_Locked|0|1|Used by locked buttons|
-|BoardButton_UnlockedCleared|NA|0|Used by unlocked, but uncleared buttons|
-|BoardButton_UnlockedUncleared|NA|0|Used by unlocked and cleared buttons|
+|BoardButton_UnlockedCleared|NA|0|Used by unlocked, but cleared buttons|
+|BoardButton_UnlockedUncleared|NA|0|Used by unlocked and uncleared buttons|
 |BoardInfoWindow_ConfirmPlayStage|NA|0|Confirmation window to play selected stage|
 |BoardInfoWindow_ConfirmPlayStageNo|NA|NA|Play confirmation window "No" option|
 |BoardInfoWindow_ConfirmPlayStageYes|NA|NA|Play confirmation window "Yes" option|
